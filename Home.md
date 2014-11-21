@@ -10,7 +10,6 @@ Store EntityManager as a static variable at the applicaiton level.
     props.put("cql.packagestoscan", "org.w3cloud.jom.testmodels");
     CqlEntityManager em=CqlEntityManagerFactory.createEntityManger(props);
 </pre>
-<pre>
-Point 1
-pint 2
-</pre>
+Para1
+
+Para2

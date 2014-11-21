@@ -1,9 +1,9 @@
 ## JOM reference
 ### Create Entity Manager
 Usage:
-
-            Properties props=new Properties();
-            //You can also pass multiple contact points and port numbers.
+    
+    Properties props=new Properties();
+    //You can also pass multiple contact points and port numbers.
             // Example: props.put("cql.contactpoints", "localhost:9042,anotherhost:9042");
             props.put("cql.contactpoints", "localhost");
             props.put("cql.keyspace","jom_test");

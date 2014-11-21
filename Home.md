@@ -1,5 +1,5 @@
 ## JOM reference
 ### Create Entity Manager
-Usage:
+Usage:<br/>
      This is a code block
      This is as well

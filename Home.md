@@ -1,1 +1,1 @@
-Welcome to the cassandra-jom wiki!
+# JOM reference

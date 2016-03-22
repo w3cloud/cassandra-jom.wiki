@@ -1,1 +1,0 @@
-[Create Entity Manager](#create-entity-manager)

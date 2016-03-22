@@ -55,3 +55,17 @@ public class CarModel {
 
 ####@CqlTransient
 * Any in-memory variables that you do not want to persist in the database, mark it with @CqlTransit annotation.
+
+####@CqlEmbed
+*  Do not annotate embedded (eg. Address) object with @CqlEntity.
+*  JOM create fields for each embedded object.
+*  Field naming convention: deliver_address__city.
+ <pre>
+  @CqlEntity
+  public class Customer{
+  .....
+    @CqlEmbed
+    public Address deliveryAddress;
+  ...
+  }
+</pre>

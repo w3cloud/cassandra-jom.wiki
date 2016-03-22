@@ -48,6 +48,7 @@ public class CarModel {
 ####@CqlId
 * Partition key field is annotated with CqlId(idType=IdType.PARTITION_KEY) annotation.
 * Cluster key field is annotated with CqlId(idType=IdType.CLUSTER_KEY) annotation.
+* More than one field can be annotated with this annotation to make a composite key.
 
 ####@CqlAutoGen
 * Any UUID field can be annotated with @CqlAutoGen

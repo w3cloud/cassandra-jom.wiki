@@ -51,7 +51,7 @@ public class CarModel {
 
 ####@CqlAutoGen
 * Any UUID field can be annotated with @CqlAutoGen
-* JOM auto generate such ID fields with a GUID value.
+* JOM auto populates such ID fields with a GUID value.
 
 ####@CqlTransient
 * Any in-memory variables that you do not want to persist in the database, mark it with @CqlTransit annotation.

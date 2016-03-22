@@ -1,22 +1,10 @@
 ## JOM reference
 ### Create Entity Manager
-Store EntityManager as a static variable at the application level. For each, keyspace create an entity manager.
-<pre>
-    Usage:
-   public class App{
-   private static CqlEntityManager em;
-    public static void init(){
-      Properties props=new Properties();
-      props.put("cql.contactpoints", "localhost");
-      props.put("cql.keyspace","jom_test");
-      props.put("cql.synctableschema", "true");
-      props.put("cql.packagestoscan", "org.w3cloud.jom.testmodels");
-      em=CqlEntityManagerFactory.createEntityManger(props);
-  }
-  }
-</pre>
+* Store EntityManager as a static variable at the application level.
+* Have a separate entity manager for each, keyspace.
+* You can connect to SSL enabled nodes.
+* Each property of createEntityManager is documented below.
 
-Connecting to a ssl enabled cluster. Cassandra jom version 1.2.11 and later adds ssl support
 <pre>
    public class App{
      private static CqlEntityManager em;

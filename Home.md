@@ -37,4 +37,4 @@
  
 ### Entity Object Annotations
 ####@CqlEntity
-Annotate, you domain object classes with @CqlEntity annotation.
+Annotate your domain objects with @CqlEntity annotation.

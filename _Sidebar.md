@@ -1,1 +1,1 @@
-https://github.com/w3cloud/cassandra-jom/wiki#create-entity-manager
+[Create Entity Manager](#create-entity-manager)

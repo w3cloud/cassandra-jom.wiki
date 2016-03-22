@@ -31,3 +31,5 @@ Connecting to a ssl enabled cluster. Cassandra jom version 1.2.11 and later adds
     
     CqlEntityManager em=CqlEntityManagerFactory.createEntityManger(props);
 </pre>
+### Entity Object Annotations
+####@CqlEntity

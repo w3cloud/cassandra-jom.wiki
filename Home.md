@@ -104,7 +104,7 @@ public interface CqlEntityManager {
   void update(BatchStatement batchStatement, Object entity);
   \<T\>void updateColumn(T entity, CqlStatement\<T\> statement);
   \<T\>void updateColumn(BatchStatement batchStatement, T entity, CqlStatement\<T\> statement);
-  
 }
+
 </pre>
 

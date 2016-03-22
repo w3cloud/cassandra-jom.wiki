@@ -127,7 +127,6 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 * With BatchStatment, multiple Create/update/delete operations can be performed in a single transaction.
 * Multiple operations are performed and at the end the operations are committed only when the execute method is called.
 <pre>
-
 	BatchStatement stmt=new BatchStatement();
 	CustOrder order=new CustOrder();
 	//... Set required Order fields
@@ -135,7 +134,6 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 	CustOrderIndex orderIndex=new CustOrderIndex();
 	//..set the requried fields.
 	em.insert(stmt, orderIndex);
-	
 	//Committed only after the execute call.
 	//If an exception is encoutnered, the transaction is rolled back.
 	em.execute(stmt);

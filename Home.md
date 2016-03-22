@@ -145,4 +145,5 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 <pre>
 	em.updateColumn(restaurant, CqlBuilder.update(Customer.class).field("firstName").set("John"));
 </pre>
+
 ####Query Methods

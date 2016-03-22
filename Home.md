@@ -71,6 +71,21 @@ public class CarModel {
   }
 </pre>
 
+####@CqlStoreAsJson
+* List or array of String can be stored as json
+<pre>
+   @CqlStoreAsJson
+   public List<String> deliveryAvailableHours;
+</pre>
+* @CqlStoreAsJson does not work well with list of Objects like List<Address>.
+* For such situations, use String addressListJson to store json and Serialize and Load manually.
+<pre>
+	@JsonIgnore
+	public String addressesJson;
+	@CqlTransient
+	public List<Address> addresses;
+</pre>
+
 ### Supported Java Datatypes
 * int, long, boolean, String.
 * java.util.Date

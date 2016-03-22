@@ -77,7 +77,7 @@ public class CarModel {
    @CqlStoreAsJson
    public List<String> deliveryAvailableHours;
 </pre>
-* @CqlStoreAsJson does not work well with list of Objects like List<Address>.
+* @CqlStoreAsJson does not work well with list of Objects like List of Addresses.
 * For such situations, use String addressListJson to store json and Serialize and Load manually.
 <pre>
 	@JsonIgnore

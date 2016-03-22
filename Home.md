@@ -44,3 +44,6 @@ public class CarModel {
 ....
 }
 </pre>
+####@CqlId
+* Partition key field is annotated with CqlId(idType=IdType.PARTITION_KEY) annotation.
+* Cluster key field is annotated with CqlId(idType=IdType.CLUSTER_KEY) annotation.

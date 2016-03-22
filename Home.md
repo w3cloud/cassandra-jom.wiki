@@ -69,3 +69,9 @@ public class CarModel {
   ...
   }
 </pre>
+
+### Supported Java Datatypes
+* int, long, boolean, String.
+* java.util.Date
+* UUID
+* java.math.BigDecimal

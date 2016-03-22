@@ -113,7 +113,6 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 		//Operations are committed only when the execute method is called
 		void execute(BatchStatement batchStatement);
 
-
 		// Query Methods
 		<T> T findOne(CqlStatement<T> statement);
 		<T> List<T> findAll(CqlStatement<T> statement);
@@ -121,7 +120,6 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 		<T> List<T> findAll(CqlStatement<T> statement, CqlFilter<T> filter);
 		<T> Object[] findAllOneColumn(String coloumnNameToBeSelected, CqlStatement<T> statement);
 		<T> void findAllOneColumn(Set<Object>objSet, String coloumnNameToBeSelected, CqlStatement<T> statement);
-		
 	}
 </pre>
 

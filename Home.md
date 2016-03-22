@@ -83,7 +83,7 @@ public class CarModel {
 	@JsonIgnore
 	public String addressesJson;
 	@CqlTransient
-	public List<Address> addresses;
+	public List<<Address>> addresses;
 </pre>
 
 ### Supported Java Datatypes

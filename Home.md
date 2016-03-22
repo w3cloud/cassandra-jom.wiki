@@ -146,4 +146,19 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 	em.updateColumn(restaurant, CqlBuilder.update(Customer.class).field("firstName").set("John"));
 </pre>
 
-####Query Methods
+####Query Methods Examples
+<pre>
+	@Override
+	public CustOrder findByOrderNo(UUID restaurantId, String orderNo) {
+		CustOrder order=null;
+				
+		CustOrderIndex1 i1=em.findOne(CqlBuilder.select(CustOrderIndex1.class).field("restaurantId").eq(restaurantId).field("orderNo").eq(orderNo));
+		if (i1!=null){
+			order=em.findOne(CqlBuilder.select(CustOrder.class).field("id").eq(i1.id));
+			if (order!=null)
+				itemsFromJson(order);
+		}
+		return order;
+	}
+
+</pre>

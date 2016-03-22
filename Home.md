@@ -121,4 +121,4 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 	}
 </pre>
 
-###Create Update Delete
+###Multiple updates in One transaction

@@ -93,7 +93,7 @@ public class CarModel {
 * java.math.BigDecimal
 ### CqlEntityManager Interface
 CqlEntityManager is the core interface that your DAO will be using to perform the CRUD operations.
-
+<pre>
 	public interface CqlEntityManager {
 		//Insert Methods
 		void insert(Object entity);
@@ -106,3 +106,4 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 		<T>void updateColumn(BatchStatement batchStatement, T entity, CqlStatement<T> statement);
 	}
 
+</pre>

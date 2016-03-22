@@ -141,3 +141,9 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 	em.execute(stmt);
 
 </pre>
+####updateColumn
+* In cassandra updating a single column is more faster.
+* If you want to update just a column, use this method.
+<pre>
+	em.updateColumn(restaurant, CqlBuilder.update(Customer.class).field("firstName").set("John"));
+</pre>

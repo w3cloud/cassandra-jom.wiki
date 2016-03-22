@@ -104,5 +104,19 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 		void update(BatchStatement batchStatement, Object entity);
 		<T>void updateColumn(T entity, CqlStatement<T> statement);
 		<T>void updateColumn(BatchStatement batchStatement, T entity, CqlStatement<T> statement);
+	
+		//Delete Methods
+		void delete(Object entity);
+		<T>void deleteByKey(Class<T>entityClass, Object...keys);
+		void delete(BatchStatement batchStatement, Object entity);
+
+		// Query Methods
+		<T> T findOne(CqlStatement<T> statement);
+		<T> List<T> findAll(CqlStatement<T> statement);
+		<T> long count(CqlStatement<T> statement);
+		<T> List<T> findAll(CqlStatement<T> statement, CqlFilter<T> filter);
+		<T> Object[] findAllOneColumn(String coloumnNameToBeSelected, CqlStatement<T> statement);
+		<T> void findAllOneColumn(Set<Object>objSet, String coloumnNameToBeSelected, CqlStatement<T> statement);
+		
 	}
 </pre>

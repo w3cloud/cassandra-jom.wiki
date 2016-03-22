@@ -37,4 +37,10 @@
  
 ### Entity Object Annotations
 ####@CqlEntity
-Annotate your domain objects with @CqlEntity annotation.
+Annotate your domain objects with @CqlEntity annotation. JOM will create schema, if it does not exist. If the schema  exists, it compares and adds the missing columns. 
+<pre>
+@CqlEntity
+public class CarModel {
+....
+}
+</pre>

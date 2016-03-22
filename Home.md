@@ -75,7 +75,7 @@ public class CarModel {
 * List or array of String can be stored as json
 <pre>
    @CqlStoreAsJson
-   public List<String> deliveryAvailableHours;
+   public List\<String\> phoneNos;
 </pre>
 * @CqlStoreAsJson does not work well with list of Objects like List of Addresses.
 * For such situations, use String addressListJson to store json and Serialize and Load manually.

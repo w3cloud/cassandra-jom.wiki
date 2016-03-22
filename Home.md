@@ -110,6 +110,10 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 		<T>void deleteByKey(Class<T>entityClass, Object...keys);
 		void delete(BatchStatement batchStatement, Object entity);
 
+		//Operations are committed only when the execute method is called
+		void execute(BatchStatement batchStatement);
+
+
 		// Query Methods
 		<T> T findOne(CqlStatement<T> statement);
 		<T> List<T> findAll(CqlStatement<T> statement);
@@ -122,3 +126,8 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 </pre>
 
 ###Multiple updates in One transaction
+* With BatchStatment, multiple Create/update/delete operations can be performed in a single transaction.
+* Multiple operations are performed and at the end the operations are committed only when the execute
+<pre>
+
+</pre>

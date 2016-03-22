@@ -105,5 +105,4 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 		<T>void updateColumn(T entity, CqlStatement<T> statement);
 		<T>void updateColumn(BatchStatement batchStatement, T entity, CqlStatement<T> statement);
 	}
-
 </pre>

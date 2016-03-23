@@ -149,6 +149,13 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 ####Query Methods Examples
 <pre>
 	@Override
+	public CustOrder findById(UUID id) {
+		CustOrder order=em.findOne(CqlBuilder.select(CustOrder.class).field("id").eq(id));
+		return order;
+	}
+</pre>
+<pre>
+	@Override
 	public CustOrder findByOrderNo(UUID restaurantId, String orderNo) {
 		CustOrder order=null;
 				

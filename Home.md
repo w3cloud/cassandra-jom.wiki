@@ -155,5 +155,4 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 		CustOrderIndex1 i1=em.findOne(CqlBuilder.select(CustOrderIndex1.class).field("restaurantId").eq(restaurantId).field("orderNo").eq(orderNo));
 		return order;
 	}
-
 </pre>

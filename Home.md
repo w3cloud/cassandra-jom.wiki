@@ -156,3 +156,16 @@ CqlEntityManager is the core interface that your DAO will be using to perform th
 		return order;
 	}
 </pre>
+
+<pre>
+	@Override
+	public List<CustOrder> findByStatusAndDateRange(UUID restaurantId,
+			String status, Date dt1, Date dt2) {
+		Set<Object> idSet=new HashSet<Object>();
+		em.findAllOneColumn(idSet,"id",CqlBuilder.select(CustOrderLink5.class).field("restaurantId").eq(restaurantId).field("status").eq(status).field("orderDtTm").ge(dt1).field("orderDtTm").le(dt2).limit(500));
+		
+		List<CustOrder> orders=em.findAll(CqlBuilder.select(CustOrder.class).field("id").in(idSet));
+		return orders; 
+	}
+
+</pre>
